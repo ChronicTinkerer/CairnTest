@@ -1,0 +1,10 @@
+## Interface: 120005
+## Title: Cairn Test
+## Notes: Smoke test for the Cairn library. Subscribes to PLAYER_LOGIN via Cairn.Events.
+## Author: ChronicTinkerer
+## Version: 0.1.0
+## Dependencies: Cairn
+## SavedVariables: CairnTestDB
+## DefaultState: enabled
+
+Core.lua
